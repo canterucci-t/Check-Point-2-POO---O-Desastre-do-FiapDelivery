@@ -1,0 +1,7 @@
+Pacote codigo=BR999, peso=10.5 kg, status=Pendente | Caminhao placa=ABC1234, capacidade=500.0 kg, eixos=6
+Levando o pacote BR999 no veiculo ABC1234
+Status final: Entregue
+
+Pacote codigo=BR123, peso=2.0 kg, status=Pendente | Moto placa=XYZ9876, capacidade=20.0 kg, possuiBau=true
+Levando o pacote BR123 no veiculo XYZ9876
+Status final: Entregue
